@@ -1,203 +1,203 @@
 {
-  "built": "2026-11-22T02:15:55.494912+00:00",
+  "built": "2026-11-29T02:15:54.647770+00:00",
   "charts": {
     "btcusd_daily_bitstamp": {
       "file": "btcusd_daily_bitstamp.csv",
-      "rows": 5576,
+      "rows": 5583,
       "source": "Bitstamp v2 ohlc",
-      "span": "2011-08-18 00:00:00 -> 2026-11-22 00:00:00"
+      "span": "2011-08-18 00:00:00 -> 2026-11-29 00:00:00"
     },
     "btcusd_hourly_bitstamp": {
       "file": "btcusd_hourly_bitstamp.csv",
-      "rows": 133791,
+      "rows": 133959,
       "source": "Bitstamp v2 ohlc",
-      "span": "2011-08-18 12:00:00 -> 2026-11-22 02:00:00"
+      "span": "2011-08-18 12:00:00 -> 2026-11-29 02:00:00"
     },
     "ethusd_daily_bitstamp": {
       "file": "ethusd_daily_bitstamp.csv",
-      "rows": 3386,
+      "rows": 3393,
       "source": "Bitstamp v2 ohlc",
-      "span": "2017-08-16 00:00:00 -> 2026-11-22 00:00:00"
+      "span": "2017-08-16 00:00:00 -> 2026-11-29 00:00:00"
     },
     "bi_hash-rate": {
       "file": "bi_hash-rate.csv",
-      "rows": 6529,
+      "rows": 6534,
       "source": "blockchain.info API",
-      "span": "2009-01-03 00:00:00 -> 2026-11-21 00:00:00"
+      "span": "2009-01-03 00:00:00 -> 2026-11-26 00:00:00"
     },
     "bi_difficulty": {
       "file": "bi_difficulty.csv",
-      "rows": 6529,
+      "rows": 6534,
       "source": "blockchain.info API",
-      "span": "2009-01-03 00:00:00 -> 2026-11-21 00:00:00"
+      "span": "2009-01-03 00:00:00 -> 2026-11-26 00:00:00"
     },
     "bi_n-unique-addresses": {
       "file": "bi_n-unique-addresses.csv",
-      "rows": 6501,
+      "rows": 6506,
       "source": "blockchain.info API",
-      "span": "2009-01-03 00:00:00 -> 2026-11-21 00:00:00"
+      "span": "2009-01-03 00:00:00 -> 2026-11-26 00:00:00"
     },
     "bi_n-transactions": {
       "file": "bi_n-transactions.csv",
-      "rows": 6515,
+      "rows": 6520,
       "source": "blockchain.info API",
-      "span": "2009-01-17 00:00:00 -> 2026-11-21 00:00:00"
+      "span": "2009-01-17 00:00:00 -> 2026-11-26 00:00:00"
     },
     "bi_market-cap": {
       "file": "bi_market-cap.csv",
-      "rows": 938561,
+      "rows": 939197,
       "source": "blockchain.info API",
-      "span": "2009-01-03 18:15:05 -> 2026-11-21 08:37:35"
+      "span": "2009-01-03 18:15:05 -> 2026-11-27 00:59:34"
     },
     "bi_total-bitcoins": {
       "file": "bi_total-bitcoins.csv",
-      "rows": 938557,
+      "rows": 939193,
       "source": "blockchain.info API",
-      "span": "2009-01-03 18:15:05 -> 2026-11-21 08:37:35"
+      "span": "2009-01-03 18:15:05 -> 2026-11-27 00:59:34"
     },
     "fear_greed": {
       "file": "fear_greed.csv",
-      "rows": 3213,
+      "rows": 3220,
       "source": "alternative.me (merged; history preserved)",
-      "span": "2018-02-01 -> 2026-11-22"
+      "span": "2018-02-01 -> 2026-11-29"
     },
     "dxy": {
       "file": "dxy.csv",
       "rows": 3773,
       "source": "Yahoo Finance",
-      "span": "2011-11-21 -> 2026-11-20"
+      "span": "2011-11-28 -> 2026-11-27"
     },
     "us10y": {
       "file": "us10y.csv",
       "rows": 3771,
       "source": "Yahoo Finance",
-      "span": "2011-11-21 -> 2026-11-20"
+      "span": "2011-11-28 -> 2026-11-27"
     },
     "us30y": {
       "file": "us30y.csv",
       "rows": 3771,
       "source": "Yahoo Finance",
-      "span": "2011-11-21 -> 2026-11-20"
+      "span": "2011-11-28 -> 2026-11-27"
     },
     "us3m": {
       "file": "us3m.csv",
       "rows": 3771,
       "source": "Yahoo Finance",
-      "span": "2011-11-21 -> 2026-11-20"
+      "span": "2011-11-28 -> 2026-11-27"
     },
     "vix": {
       "file": "vix.csv",
-      "rows": 3774,
+      "rows": 3775,
       "source": "Yahoo Finance",
-      "span": "2011-11-21 -> 2026-11-20"
+      "span": "2011-11-28 -> 2026-11-27"
     },
     "sp500": {
       "file": "sp500.csv",
       "rows": 3772,
       "source": "Yahoo Finance",
-      "span": "2011-11-21 -> 2026-11-20"
+      "span": "2011-11-28 -> 2026-11-27"
     },
     "nasdaq": {
       "file": "nasdaq.csv",
       "rows": 3772,
       "source": "Yahoo Finance",
-      "span": "2011-11-21 -> 2026-11-20"
+      "span": "2011-11-28 -> 2026-11-27"
     },
     "russell2000": {
       "file": "russell2000.csv",
       "rows": 3772,
       "source": "Yahoo Finance",
-      "span": "2011-11-21 -> 2026-11-20"
+      "span": "2011-11-28 -> 2026-11-27"
     },
     "gold": {
       "file": "gold.csv",
       "rows": 3772,
       "source": "Yahoo Finance",
-      "span": "2011-11-21 -> 2026-11-20"
+      "span": "2011-11-28 -> 2026-11-27"
     },
     "silver": {
       "file": "silver.csv",
       "rows": 3771,
       "source": "Yahoo Finance",
-      "span": "2011-11-21 -> 2026-11-20"
+      "span": "2011-11-28 -> 2026-11-27"
     },
     "wti": {
       "file": "wti.csv",
       "rows": 3772,
       "source": "Yahoo Finance",
-      "span": "2011-11-21 -> 2026-11-20"
+      "span": "2011-11-28 -> 2026-11-27"
     },
     "copper": {
       "file": "copper.csv",
       "rows": 3772,
       "source": "Yahoo Finance",
-      "span": "2011-11-21 -> 2026-11-20"
+      "span": "2011-11-28 -> 2026-11-27"
     },
     "ecb_usd": {
       "file": "ecb_usd.csv",
-      "rows": 7141,
+      "rows": 7146,
       "source": "ECB eurofxref-hist",
-      "span": "1999-01-04 -> 2026-11-20"
+      "span": "1999-01-04 -> 2026-11-27"
     },
     "ecb_jpy": {
       "file": "ecb_jpy.csv",
-      "rows": 7141,
+      "rows": 7146,
       "source": "ECB eurofxref-hist",
-      "span": "1999-01-04 -> 2026-11-20"
+      "span": "1999-01-04 -> 2026-11-27"
     },
     "ecb_cny": {
       "file": "ecb_cny.csv",
-      "rows": 5542,
+      "rows": 5547,
       "source": "ECB eurofxref-hist",
-      "span": "2005-04-01 -> 2026-11-20"
+      "span": "2005-04-01 -> 2026-11-27"
     },
     "fred_us_m2": {
       "file": "fred_us_m2.csv",
-      "rows": 813,
+      "rows": 814,
       "source": "FRED M2SL",
-      "span": "1959-01-01 -> 2026-09-01"
+      "span": "1959-01-01 -> 2026-10-01"
     },
     "fred_fed_balance_sheet": {
       "file": "fred_fed_balance_sheet.csv",
-      "rows": 1249,
+      "rows": 1250,
       "source": "FRED WALCL",
-      "span": "2002-12-18 -> 2026-11-18"
+      "span": "2002-12-18 -> 2026-11-25"
     },
     "fred_fed_funds_eff": {
       "file": "fred_fed_funds_eff.csv",
-      "rows": 26440,
+      "rows": 26447,
       "source": "FRED DFF",
-      "span": "1954-07-01 -> 2026-11-19"
+      "span": "1954-07-01 -> 2026-11-26"
     },
     "fred_us2y": {
       "file": "fred_us2y.csv",
-      "rows": 12614,
+      "rows": 12618,
       "source": "FRED DGS2",
-      "span": "1976-06-01 -> 2026-11-19"
+      "span": "1976-06-01 -> 2026-11-25"
     },
     "fred_us10y_fred": {
       "file": "fred_us10y_fred.csv",
-      "rows": 16206,
+      "rows": 16210,
       "source": "FRED DGS10",
-      "span": "1962-01-02 -> 2026-11-19"
+      "span": "1962-01-02 -> 2026-11-25"
     },
     "fred_us30y_fred": {
       "file": "fred_us30y_fred.csv",
-      "rows": 12436,
+      "rows": 12440,
       "source": "FRED DGS30",
-      "span": "1977-02-15 -> 2026-11-19"
+      "span": "1977-02-15 -> 2026-11-25"
     },
     "fred_breakeven10y": {
       "file": "fred_breakeven10y.csv",
-      "rows": 5976,
+      "rows": 5980,
       "source": "FRED T10YIE",
-      "span": "2003-01-02 -> 2026-11-20"
+      "span": "2003-01-02 -> 2026-11-27"
     },
     "fred_real_yield10y": {
       "file": "fred_real_yield10y.csv",
-      "rows": 5975,
+      "rows": 5979,
       "source": "FRED DFII10",
-      "span": "2003-01-02 -> 2026-11-19"
+      "span": "2003-01-02 -> 2026-11-25"
     },
     "fred_cpi": {
       "file": "fred_cpi.csv",
@@ -207,9 +207,9 @@
     },
     "fred_pce": {
       "file": "fred_pce.csv",
-      "rows": 813,
+      "rows": 814,
       "source": "FRED PCEPI",
-      "span": "1959-01-01 -> 2026-09-01"
+      "span": "1959-01-01 -> 2026-10-01"
     },
     "fred_unemployment": {
       "file": "fred_unemployment.csv",
@@ -219,9 +219,9 @@
     },
     "fred_jobless_claims": {
       "file": "fred_jobless_claims.csv",
-      "rows": 3124,
+      "rows": 3125,
       "source": "FRED ICSA",
-      "span": "1967-01-07 -> 2026-11-14"
+      "span": "1967-01-07 -> 2026-11-21"
     },
     "fred_nonfarm_payrolls": {
       "file": "fred_nonfarm_payrolls.csv",
@@ -233,31 +233,31 @@
       "file": "fred_hy_spread.csv",
       "rows": 786,
       "source": "FRED BAMLH0A0HYM2",
-      "span": "2023-11-21 -> 2026-11-19"
+      "span": "2023-11-28 -> 2026-11-26"
     },
     "fred_ig_spread": {
       "file": "fred_ig_spread.csv",
       "rows": 785,
       "source": "FRED BAMLC0A0CM",
-      "span": "2023-11-21 -> 2026-11-19"
+      "span": "2023-11-28 -> 2026-11-26"
     },
     "eth_tvl_defillama": {
       "file": "eth_tvl_defillama.csv",
-      "rows": 3344,
+      "rows": 3351,
       "source": "DefiLlama historicalChainTvl/Ethereum",
-      "span": "2017-09-27 -> 2026-11-22"
+      "span": "2017-09-27 -> 2026-11-29"
     },
     "ethbtc_daily_bitstamp": {
       "file": "ethbtc_daily_bitstamp.csv",
-      "rows": 3386,
+      "rows": 3393,
       "source": "Bitstamp v2 ohlc",
-      "span": "2017-08-16 00:00:00 -> 2026-11-22 00:00:00"
+      "span": "2017-08-16 00:00:00 -> 2026-11-29 00:00:00"
     },
     "stablecoin_total_liquidity": {
       "file": "stablecoin_total_liquidity.csv",
-      "rows": 3281,
+      "rows": 3288,
       "source": "DefiLlama stablecoincharts/all",
-      "span": "2017-11-29 -> 2026-11-22"
+      "span": "2017-11-29 -> 2026-11-29"
     },
     "gn_exchange_netflow_btc": {
       "file": "gn_exchange_netflow_btc.csv",
@@ -513,69 +513,69 @@
     },
     "fred_rrp": {
       "file": "fred_rrp.csv",
-      "rows": 3372,
+      "rows": 3376,
       "source": "FRED RRPONTSYD",
-      "span": "2003-02-07 -> 2026-11-20"
+      "span": "2003-02-07 -> 2026-11-27"
     },
     "fred_tga": {
       "file": "fred_tga.csv",
-      "rows": 1249,
+      "rows": 1250,
       "source": "FRED WTREGEN",
-      "span": "2002-12-18 -> 2026-11-18"
+      "span": "2002-12-18 -> 2026-11-25"
     },
     "tga_daily": {
       "file": "tga_daily.csv",
-      "rows": 5308,
+      "rows": 5312,
       "source": "Treasury FiscalData DTS operating cash balance (TGA, USD millions)",
-      "span": "2005-10-03 -> 2026-11-19"
+      "span": "2005-10-03 -> 2026-11-25"
     },
     "dvol_btc": {
       "file": "dvol_btc.csv",
-      "rows": 2070,
+      "rows": 2077,
       "source": "Deribit DVOL (daily close) (merged; 30d window per fetch)",
-      "span": "2021-03-24 -> 2026-11-22"
+      "span": "2021-03-24 -> 2026-11-29"
     },
     "dvol_eth": {
       "file": "dvol_eth.csv",
-      "rows": 2070,
+      "rows": 2077,
       "source": "Deribit DVOL (daily close) (merged; 30d window per fetch)",
-      "span": "2021-03-24 -> 2026-11-22"
+      "span": "2021-03-24 -> 2026-11-29"
     },
     "bn_oi_btc": {
       "file": "bn_oi_btc.csv",
-      "rows": 2272,
+      "rows": 2279,
       "source": "Binance USD-M daily metrics (BTCUSDT) (merged; 30d window per fetch)",
-      "span": "2020-09-01 -> 2026-11-20"
+      "span": "2020-09-01 -> 2026-11-27"
     },
     "bn_lsr_btc": {
       "file": "bn_lsr_btc.csv",
-      "rows": 1952,
+      "rows": 1959,
       "source": "Binance USD-M daily metrics (BTCUSDT) (merged; 30d window per fetch)",
-      "span": "2020-09-01 -> 2026-11-20"
+      "span": "2020-09-01 -> 2026-11-27"
     },
     "bn_taker_btc": {
       "file": "bn_taker_btc.csv",
-      "rows": 2142,
+      "rows": 2149,
       "source": "Binance USD-M daily metrics (BTCUSDT) (merged; 30d window per fetch)",
-      "span": "2020-09-01 -> 2026-11-20"
+      "span": "2020-09-01 -> 2026-11-27"
     },
     "bn_oi_eth": {
       "file": "bn_oi_eth.csv",
-      "rows": 1816,
+      "rows": 1823,
       "source": "Binance USD-M daily metrics (ETHUSDT) (merged; 30d window per fetch)",
-      "span": "2021-12-01 -> 2026-11-20"
+      "span": "2021-12-01 -> 2026-11-27"
     },
     "bn_lsr_eth": {
       "file": "bn_lsr_eth.csv",
-      "rows": 1496,
+      "rows": 1503,
       "source": "Binance USD-M daily metrics (ETHUSDT) (merged; 30d window per fetch)",
-      "span": "2021-12-01 -> 2026-11-20"
+      "span": "2021-12-01 -> 2026-11-27"
     },
     "bn_taker_eth": {
       "file": "bn_taker_eth.csv",
-      "rows": 1686,
+      "rows": 1693,
       "source": "Binance USD-M daily metrics (ETHUSDT) (merged; 30d window per fetch)",
-      "span": "2021-12-01 -> 2026-11-20"
+      "span": "2021-12-01 -> 2026-11-27"
     },
     "bn_funding_btc": {
       "file": "bn_funding_btc.csv",
@@ -651,147 +651,147 @@
     },
     "solusd_daily_yahoo": {
       "file": "solusd_daily_yahoo.csv",
-      "rows": 2417,
+      "rows": 2424,
       "source": "Yahoo Finance SOL-USD (CCC aggregate)",
-      "span": "2020-04-10 00:00:00 -> 2026-11-22 00:00:00"
+      "span": "2020-04-10 00:00:00 -> 2026-11-29 00:00:00"
     },
     "solusd_daily_okx": {
       "file": "solusd_daily_okx.csv",
-      "rows": 2245,
+      "rows": 2252,
       "source": "OKX v5 history-candles SOL-USDT (1D)",
-      "span": "2020-09-29 16:00:00 -> 2026-11-21 16:00:00"
+      "span": "2020-09-29 16:00:00 -> 2026-11-28 16:00:00"
     },
     "sol_tvl_defillama": {
       "file": "sol_tvl_defillama.csv",
-      "rows": 2077,
+      "rows": 2084,
       "source": "DefiLlama historicalChainTvl/Solana",
-      "span": "2021-03-17 -> 2026-11-22"
+      "span": "2021-03-17 -> 2026-11-29"
     },
     "sol_stablecoins_defillama": {
       "file": "sol_stablecoins_defillama.csv",
-      "rows": 1657,
+      "rows": 1664,
       "source": "DefiLlama stablecoincharts/Solana (peggedUSD circulating)",
-      "span": "2021-09-10 -> 2026-11-22"
+      "span": "2021-09-10 -> 2026-11-29"
     },
     "sol_dex_volume_defillama": {
       "file": "sol_dex_volume_defillama.csv",
-      "rows": 1875,
+      "rows": 1881,
       "source": "DefiLlama overview/dexs/solana (daily DEX volume)",
-      "span": "2021-10-02 -> 2026-11-22"
+      "span": "2021-10-02 -> 2026-11-28"
     },
     "sol_fees_defillama": {
       "file": "sol_fees_defillama.csv",
-      "rows": 2135,
+      "rows": 2141,
       "source": "DefiLlama summary/fees/solana (dailyFees + dailyRevenue)",
-      "span": "2021-01-17 -> 2026-11-21"
+      "span": "2021-01-17 -> 2026-11-27"
     },
     "solbtc_daily_okx": {
       "file": "solbtc_daily_okx.csv",
-      "rows": 2245,
+      "rows": 2252,
       "source": "OKX v5 history-candles SOL-BTC (1D, traded cross)",
-      "span": "2020-09-29 16:00:00 -> 2026-11-21 16:00:00"
+      "span": "2020-09-29 16:00:00 -> 2026-11-28 16:00:00"
     },
     "sol_mcap_cmc": {
       "file": "sol_mcap_cmc.csv",
-      "rows": 2417,
+      "rows": 2424,
       "source": "CoinMarketCap data-api cryptocurrency/historical id=5426 (daily)",
-      "span": "2020-04-10 -> 2026-11-21"
+      "span": "2020-04-10 -> 2026-11-28"
     },
     "cmc_total_mcap": {
       "file": "cmc_total_mcap.csv",
-      "rows": 2416,
+      "rows": 2423,
       "source": "CoinMarketCap data-api global-metrics/quotes/historical (daily)",
-      "span": "2020-04-10 -> 2026-11-22"
+      "span": "2020-04-10 -> 2026-11-29"
     },
     "sol_dominance": {
       "file": "sol_dominance.csv",
-      "rows": 2362,
+      "rows": 2369,
       "source": "derived: sol_mcap_cmc / cmc_total_mcap * 100",
-      "span": "2020-06-02 -> 2026-11-21"
+      "span": "2020-06-02 -> 2026-11-28"
     },
     "soleth_daily": {
       "file": "soleth_daily.csv",
-      "rows": 2417,
+      "rows": 2424,
       "source": "derived from solusd_daily_yahoo / ethusd_daily_bitstamp closes",
-      "span": "2020-04-10 00:00:00 -> 2026-11-22 00:00:00"
+      "span": "2020-04-10 00:00:00 -> 2026-11-29 00:00:00"
     },
     "zecusd_daily_bitfinex": {
       "file": "zecusd_daily_bitfinex.csv",
-      "rows": 3677,
+      "rows": 3684,
       "source": "Bitfinex v2 candles trade:1D:tZECUSD",
-      "span": "2016-10-29 00:00:00 -> 2026-11-22 00:00:00"
+      "span": "2016-10-29 00:00:00 -> 2026-11-29 00:00:00"
     },
     "zecbtc_daily_bitfinex": {
       "file": "zecbtc_daily_bitfinex.csv",
-      "rows": 3678,
+      "rows": 3685,
       "source": "Bitfinex v2 candles trade:1D:tZECBTC (traded cross)",
-      "span": "2016-10-28 00:00:00 -> 2026-11-22 00:00:00"
+      "span": "2016-10-28 00:00:00 -> 2026-11-29 00:00:00"
     },
     "zecusd_daily_okx": {
       "file": "zecusd_daily_okx.csv",
-      "rows": 364,
+      "rows": 371,
       "source": "OKX v5 history-candles ZEC-USDT (1D)",
-      "span": "2025-11-23 16:00:00 -> 2026-11-21 16:00:00"
+      "span": "2025-11-23 16:00:00 -> 2026-11-28 16:00:00"
     },
     "zec_mcap_cmc": {
       "file": "zec_mcap_cmc.csv",
-      "rows": 3676,
+      "rows": 3683,
       "source": "CoinMarketCap data-api cryptocurrency/historical id=1437 (daily)",
-      "span": "2016-10-29 -> 2026-11-21"
+      "span": "2016-10-29 -> 2026-11-28"
     },
     "zec_dominance": {
       "file": "zec_dominance.csv",
-      "rows": 2415,
+      "rows": 2422,
       "source": "derived: zec_mcap_cmc / cmc_total_mcap * 100",
-      "span": "2020-04-10 -> 2026-11-21"
+      "span": "2020-04-10 -> 2026-11-28"
     },
     "zeceth_daily": {
       "file": "zeceth_daily.csv",
-      "rows": 3386,
+      "rows": 3393,
       "source": "derived from zecusd_daily_bitfinex / ethusd_daily_bitstamp closes",
-      "span": "2017-08-16 00:00:00 -> 2026-11-22 00:00:00"
+      "span": "2017-08-16 00:00:00 -> 2026-11-29 00:00:00"
     },
     "fred_breakeven5y5y": {
       "file": "fred_breakeven5y5y.csv",
-      "rows": 5976,
+      "rows": 5980,
       "source": "FRED T5YIFR",
-      "span": "2003-01-02 -> 2026-11-20"
+      "span": "2003-01-02 -> 2026-11-27"
     },
     "bn_oi_sol": {
       "file": "bn_oi_sol.csv",
-      "rows": 1816,
+      "rows": 1823,
       "source": "Binance USD-M daily metrics (SOLUSDT) (merged; 30d window per fetch)",
-      "span": "2021-12-01 -> 2026-11-20"
+      "span": "2021-12-01 -> 2026-11-27"
     },
     "bn_lsr_sol": {
       "file": "bn_lsr_sol.csv",
-      "rows": 1496,
+      "rows": 1503,
       "source": "Binance USD-M daily metrics (SOLUSDT) (merged; 30d window per fetch)",
-      "span": "2021-12-01 -> 2026-11-20"
+      "span": "2021-12-01 -> 2026-11-27"
     },
     "bn_taker_sol": {
       "file": "bn_taker_sol.csv",
-      "rows": 1686,
+      "rows": 1693,
       "source": "Binance USD-M daily metrics (SOLUSDT) (merged; 30d window per fetch)",
-      "span": "2021-12-01 -> 2026-11-20"
+      "span": "2021-12-01 -> 2026-11-27"
     },
     "bn_oi_zec": {
       "file": "bn_oi_zec.csv",
-      "rows": 1815,
+      "rows": 1822,
       "source": "Binance USD-M daily metrics (ZECUSDT) (merged; 30d window per fetch)",
-      "span": "2021-12-01 -> 2026-11-20"
+      "span": "2021-12-01 -> 2026-11-27"
     },
     "bn_lsr_zec": {
       "file": "bn_lsr_zec.csv",
-      "rows": 1495,
+      "rows": 1502,
       "source": "Binance USD-M daily metrics (ZECUSDT) (merged; 30d window per fetch)",
-      "span": "2021-12-01 -> 2026-11-20"
+      "span": "2021-12-01 -> 2026-11-27"
     },
     "bn_taker_zec": {
       "file": "bn_taker_zec.csv",
-      "rows": 1685,
+      "rows": 1692,
       "source": "Binance USD-M daily metrics (ZECUSDT) (merged; 30d window per fetch)",
-      "span": "2021-12-01 -> 2026-11-20"
+      "span": "2021-12-01 -> 2026-11-27"
     },
     "bn_funding_sol": {
       "file": "bn_funding_sol.csv",
